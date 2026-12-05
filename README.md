@@ -18,7 +18,7 @@ an OVERNIGHT band with their true dates, and a DATE CHECK strip
 names the big stories deliberately left out because they are not
 5 December news.
 
-`main.py` (Python 3, standard library only) checks the embedded
+`main.py` (Python 3, standard library only) checks the shipped
 image is a complete PNG inside the contest limits and writes it to
 the output directory. Two runs produce identical bytes.
 
